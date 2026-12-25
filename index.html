@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Official Privacy Policy for MergeStrike, an Android puzzle game developed by Subrat Singh."
+    >
+
+    <meta name="author" content="Subrat Singh">
+
+    <title>Privacy Policy | MergeStrike</title>
+
+    <style>
+        :root {
+            --background: #070d20;
+            --card: #101a36;
+            --primary: #ffca28;
+            --secondary: #38bdf8;
+            --text: #e2e8f0;
+            --muted: #a1aec6;
+            --border: rgba(255, 255, 255, 0.09);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        header {
+            background:
+                radial-gradient(
+                    circle at top right,
+                    rgba(255, 193, 7, 0.12),
+                    transparent 45%
+                ),
+                linear-gradient(135deg, #071334, #102865);
+            padding: 65px 0;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .ball {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 25px;
+            font-weight: 900;
+            color: #071334;
+        }
+
+        .ball span {
+            background: white;
+            border-radius: 50%;
+            width: 39px;
+            height: 39px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .blue {
+            background: radial-gradient(
+                circle at 30% 25%,
+                #80eaff,
+                #0084ff 45%,
+                #0033a0
+            );
+            box-shadow: 0 0 24px #0084ff66;
+            transform: rotate(-10deg);
+        }
+
+        .gold {
+            background: radial-gradient(
+                circle at 30% 25%,
+                #fff9a5,
+                #ffc400 45%,
+                #d97706
+            );
+            box-shadow: 0 0 24px #ffc40055;
+            margin-left: -5px;
+            transform: translateY(-12px) rotate(10deg);
+        }
+
+        .brand {
+            font-size: clamp(32px, 6vw, 48px);
+            font-weight: 900;
+            letter-spacing: -1.5px;
+            color: white;
+        }
+
+        .brand span {
+            color: var(--primary);
+        }
+
+        header h1 {
+            font-size: clamp(24px, 5vw, 34px);
+            margin-top: 8px;
+            font-weight: 600;
+        }
+
+        .updated {
+            color: var(--muted);
+            font-size: 14px;
+            margin-top: 12px;
+        }
+
+        main {
+            padding: 35px 0;
+        }
+
+        .intro {
+            padding: 24px;
+            border-radius: 16px;
+            background: rgba(56, 189, 248, 0.07);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            margin-bottom: 25px;
+        }
+
+        .section {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 28px;
+            margin-bottom: 18px;
+        }
+
+        h2 {
+            color: white;
+            font-size: 21px;
+            font-weight: 650;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .number {
+            color: var(--primary);
+            margin-right: 8px;
+        }
+
+        p {
+            color: var(--muted);
+            font-size: 16px;
+            margin-bottom: 12px;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        strong {
+            color: var(--text);
+        }
+
+        ul {
+            padding-left: 23px;
+            margin: 12px 0;
+        }
+
+        li {
+            color: var(--muted);
+            margin-bottom: 7px;
+        }
+
+        li::marker {
+            color: var(--primary);
+        }
+
+        a {
+            color: var(--secondary);
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .contact {
+            border-color: rgba(255, 202, 40, 0.25);
+            background: linear-gradient(
+                135deg,
+                #101a36,
+                #172346
+            );
+        }
+
+        .email-button {
+            display: inline-block;
+            background: var(--primary);
+            color: #071334;
+            padding: 12px 24px;
+            border-radius: 10px;
+            font-weight: 700;
+            margin-top: 14px;
+            transition: background 0.2s ease;
+        }
+
+        .email-button:hover {
+            background: #ffe082;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 15px;
+            border-top: 1px solid var(--border);
+        }
+
+        footer p {
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 42px 0;
+            }
+
+            .section {
+                padding: 20px;
+                border-radius: 14px;
+            }
+
+            .intro {
+                padding: 20px;
+            }
+
+            h2 {
+                font-size: 19px;
+            }
+
+            p, li {
+                font-size: 15px;
+            }
+
+            main {
+                padding: 24px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+
+            <div class="logo" aria-hidden="true">
+                <div class="ball blue">
+                    <span>5</span>
+                </div>
+
+                <div class="ball gold">
+                    <span>12</span>
+                </div>
+            </div>
+
+            <div class="brand">
+                Merge<span>Strike</span>
+            </div>
+
+            <h1>Privacy Policy</h1>
+
+            <p class="updated">
+                Last updated: December 25, 2026
+            </p>
+
+        </div>
+    </header>
+
+    <main class="container">
+
+        <div class="intro">
+            <p>
+                <strong>MergeStrike</strong> is an Android
+                puzzle game developed by
+                <strong>Subrat Singh</strong>.
+            </p>
+
+            <p>
+                This Privacy Policy explains how information
+                is handled when you download, install and
+                use MergeStrike. Your privacy is important
+                to us, and we aim to provide a safe and
+                enjoyable gaming experience.
+            </p>
+        </div>
+
+        <section class="section">
+            <h2>
+                <span class="number">01.</span>
+                Information We Collect
+            </h2>
+
+            <p>
+                MergeStrike does not require users to create
+                an account, register or provide personal
+                information to play the game.
+            </p>
+
+            <p>
+                The game does not directly request the
+                following personal information for gameplay:
+            </p>
+
+            <ul>
+                <li>Full name</li>
+                <li>Email address</li>
+                <li>Phone number</li>
+                <li>Residential address</li>
+                <li>Precise GPS location</li>
+                <li>Contacts or personal photographs</li>
+                <li>Banking or payment information</li>
+            </ul>
+
+            <p>
+                Information voluntarily provided when
+                contacting us for support is handled as
+                described in this policy.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">02.</span>
+                Local Data Storage
+            </h2>
+
+            <p>
+                MergeStrike may store gameplay-related
+                information locally on your device to
+                maintain your gaming experience.
+            </p>
+
+            <ul>
+                <li>High scores</li>
+                <li>Game progress</li>
+                <li>Sound and music preferences</li>
+                <li>Gameplay settings</li>
+                <li>Tutorial completion status</li>
+            </ul>
+
+            <p>
+                This information helps the game remember
+                your preferences and progress between
+                gameplay sessions.
+            </p>
+
+            <p>
+                Your device's operating system may include
+                locally stored information in its backup
+                services, depending on your device settings.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">03.</span>
+                Advertisements
+            </h2>
+
+            <p>
+                The current version of MergeStrike is
+                designed to provide an ad-free gaming
+                experience.
+            </p>
+
+            <p>
+                Banner advertisements and interstitial
+                advertisements are disabled. The game's
+                advertisement manager does not initialize,
+                request or display advertisements.
+            </p>
+
+            <p>
+                The application includes the Google Mobile
+                Ads SDK as part of its existing software
+                dependencies, although advertising
+                functionality is currently disabled.
+            </p>
+
+            <p>
+                Google Mobile Ads SDK may process technical
+                information, depending on its configuration
+                and activity, including:
+            </p>
+
+            <ul>
+                <li>IP address</li>
+                <li>Device identifiers</li>
+                <li>Advertising identifiers</li>
+                <li>Diagnostic information</li>
+                <li>Application interaction information</li>
+            </ul>
+
+            <p>
+                If advertising is introduced in a future
+                version, this Privacy Policy will be updated
+                to describe the applicable advertising
+                services and data practices.
+            </p>
+
+            <p>
+                <a
+                    href="https://policies.google.com/privacy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Google Privacy Policy ↗
+                </a>
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">04.</span>
+                Third-Party Services
+            </h2>
+
+            <p>
+                MergeStrike is developed using the Unity
+                game engine and includes third-party
+                software components that may process
+                technical information depending on their
+                configuration and enabled services.
+            </p>
+
+            <p>
+                These services may have their own privacy
+                policies governing how information is
+                processed.
+            </p>
+
+            <ul>
+                <li>
+                    <a
+                        href="https://unity.com/legal/privacy-policy"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Unity Privacy Policy ↗
+                    </a>
+                </li>
+
+                <li>
+                    <a
+                        href="https://policies.google.com/privacy"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Google Privacy Policy ↗
+                    </a>
+                </li>
+            </ul>
+
+            <p>
+                Application distribution platforms may
+                independently process information related
+                to downloads, installations and updates
+                under their respective privacy policies.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">05.</span>
+                Application Permissions
+            </h2>
+
+            <p>
+                MergeStrike is designed to operate without
+                requiring access to sensitive personal
+                information for its core gameplay.
+            </p>
+
+            <p>
+                The application may include standard
+                Android permissions associated with
+                internet connectivity, network status,
+                vibration and integrated software
+                components.
+            </p>
+
+            <p>
+                You can review the permissions available
+                for MergeStrike through your Android
+                device's application settings.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">06.</span>
+                How Information Is Used
+            </h2>
+
+            <p>
+                Information handled by MergeStrike may
+                be used for the following purposes:
+            </p>
+
+            <ul>
+                <li>Providing core gameplay functionality</li>
+                <li>Saving game progress and preferences</li>
+                <li>Maintaining application functionality</li>
+                <li>Resolving technical issues</li>
+                <li>Responding to support requests</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">07.</span>
+                Data Sharing
+            </h2>
+
+            <p>
+                We do not sell or rent users' personal
+                information.
+            </p>
+
+            <p>
+                Information may be processed by integrated
+                third-party services as described in this
+                policy or disclosed when required by
+                applicable law.
+            </p>
+
+            <p>
+                If you voluntarily contact us, your email
+                address and message may be processed by
+                our email service provider to deliver and
+                manage correspondence.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">08.</span>
+                Data Retention and Deletion
+            </h2>
+
+            <p>
+                Locally stored gameplay information remains
+                on your device until it is deleted, reset
+                or removed through your device settings.
+            </p>
+
+            <p>
+                You can delete locally stored application
+                data by following these steps:
+            </p>
+
+            <ul>
+                <li>Open your Android device settings.</li>
+                <li>Navigate to Apps or Manage Apps.</li>
+                <li>Select MergeStrike.</li>
+                <li>Open Storage.</li>
+                <li>Select Clear Data or Clear Storage.</li>
+            </ul>
+
+            <p>
+                Clearing application data will reset your
+                locally saved game progress and preferences.
+            </p>
+
+            <p>
+                Support correspondence is retained only
+                as long as reasonably necessary to resolve
+                your request or comply with applicable
+                legal obligations.
+            </p>
+
+            <p>
+                Data processed independently by third-party
+                services is subject to their respective
+                retention and deletion policies.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">09.</span>
+                Children's Privacy
+            </h2>
+
+            <p>
+                We do not knowingly request or collect
+                personal information directly from children
+                through gameplay.
+            </p>
+
+            <p>
+                If you are a parent or guardian and believe
+                that your child has provided personal
+                information to us, please contact us so
+                that we can review the matter and take
+                appropriate action.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">10.</span>
+                Data Security
+            </h2>
+
+            <p>
+                We aim to use reasonable measures to
+                protect information associated with the
+                application and support communications.
+            </p>
+
+            <p>
+                However, no method of electronic storage
+                or transmission can guarantee absolute
+                security.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">11.</span>
+                Your Privacy Rights
+            </h2>
+
+            <p>
+                Depending on applicable laws, you may
+                have the right to request access to,
+                correction of or deletion of personal
+                information held by us.
+            </p>
+
+            <p>
+                You may also contact us to raise a privacy
+                concern or submit a grievance regarding
+                the handling of your information.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">12.</span>
+                Website Privacy
+            </h2>
+
+            <p>
+                This privacy policy page does not use
+                advertising scripts, tracking cookies
+                or third-party analytics tools.
+            </p>
+
+            <p>
+                The website hosting provider may process
+                technical information, such as IP addresses,
+                to deliver and secure this website.
+            </p>
+
+            <p>
+                <a
+                    href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    GitHub Privacy Statement ↗
+                </a>
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>
+                <span class="number">13.</span>
+                Changes to This Privacy Policy
+            </h2>
+
+            <p>
+                We may update this Privacy Policy from
+                time to time to reflect changes in
+                application features, third-party services
+                or applicable privacy requirements.
+            </p>
+
+            <p>
+                Any changes will be published on this page
+                along with a revised last updated date.
+            </p>
+        </section>
+
+        <section class="section contact">
+            <h2>
+                <span class="number">14.</span>
+                Contact Us
+            </h2>
+
+            <p>
+                If you have any questions, concerns,
+                complaints or requests regarding this
+                Privacy Policy, please contact us.
+            </p>
+
+            <p>
+                <strong>Application:</strong>
+                MergeStrike
+            </p>
+
+            <p>
+                <strong>Developer:</strong>
+                Subrat Singh
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Kanpur, Uttar Pradesh, India
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                <a href="mailto:dev.subrat777@gmail.com">
+                    dev.subrat777@gmail.com
+                </a>
+            </p>
+
+            <a
+                class="email-button"
+                href="mailto:dev.subrat777@gmail.com?subject=MergeStrike%20Privacy%20Enquiry"
+            >
+                Contact Developer
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 MergeStrike. All rights reserved.
+        </p>
+
+        <p>
+            Developed by Subrat Singh
+        </p>
+    </footer>
+
+</body>
+</html>
